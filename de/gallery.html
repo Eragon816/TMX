@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerie – TeamX Kreativportfolio</title>
+    <meta
+      name="description"
+      content="Entdecken Sie die Arbeiten von TeamX – 3D-Blender-Renderings, Webdesign-Projekte, Grafikdesign und Markenidentitäten."
+    />
+    <meta property="og:title" content="Galerie – TeamX Kreativportfolio" />
+    <meta
+      property="og:description"
+      content="Entdecken Sie die Arbeiten von TeamX – 3D-Blender-Renderings, Webdesign-Projekte, Grafikdesign und Markenidentitäten."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="./gallery.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Canonical & Multilingual Alternate Hreflang Links -->
+    <link rel="canonical" href="./gallery.html" />
+    <link rel="alternate" hreflang="en" href="../gallery.html" />
+    <link rel="alternate" hreflang="de" href="./gallery.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/gallery.html" />
+    <link rel="alternate" hreflang="x-default" href="../gallery.html" />
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/normalize.css" />
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/gallery.css" />
+    <link rel="stylesheet" href="../css/language-switcher.css" />
+
+    <!-- External Theme and Site Logic Script -->
+    <script type="module" src="../js/i18n.js"></script>
+    <script type="module" src="../main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#gallery-page">Zum Galerieinhalt springen</a>
+
+    <!-- start Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <a href="./index.html" class="logo" aria-label="TeamX Startseite">
+          <img src="../assets/Logo/violet short.png" alt="TeamX Emblem" />
+        </a>
+        <nav class="header-nav" id="mainNavigation" aria-label="Hauptnavigation">
+          <ul class="main-nav">
+            <li>
+              <button
+                class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="servicesMenu"
+                aria-haspopup="true"
+              >
+                Leistungen <i class="fas fa-chevron-down" style="font-size: 12px; margin-left: 6px;" aria-hidden="true"></i>
+              </button>
+              <div class="services-mega-menu" id="servicesMenu" role="region" aria-label="Leistungsübersicht">
+                <div class="services-nav-group">
+                  <div class="services-nav-group__header">
+                    <span class="services-nav-group__icon"><i class="fas fa-cube" aria-hidden="true"></i></span>
+                    <h3 class="services-nav-group__title">3D &amp; Visualisierung</h3>
+                  </div>
+                  <ul class="services-nav-group__links">
+                    <li><a href="./services/3d-scene-creation.html">3D-Szenenerstellung <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                    <li><a href="./services/product-animation.html">Produktanimation <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                  </ul>
+                </div>
+
+                <div class="services-nav-group">
+                  <div class="services-nav-group__header">
+                    <span class="services-nav-group__icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></span>
+                    <h3 class="services-nav-group__title">Websites &amp; UI/UX</h3>
+                  </div>
+                  <ul class="services-nav-group__links">
+                    <li><a href="./services/website-design-development.html">Webseitenentwicklung <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                    <li><a href="./services/ui-ux-design.html">UI/UX-Design <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                  </ul>
+                </div>
+
+                <div class="services-nav-group">
+                  <div class="services-nav-group__header">
+                    <span class="services-nav-group__icon"><i class="fas fa-palette" aria-hidden="true"></i></span>
+                    <h3 class="services-nav-group__title">Branding &amp; Kreativ</h3>
+                  </div>
+                  <ul class="services-nav-group__links">
+                    <li><a href="./services/graphic-design-print.html">Grafikdesign &amp; Print <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                    <li><a href="./services/video-editing-content-creation.html">Videoschnitt &amp; Content <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                    <li><a href="./services/branding-identity.html">Branding &amp; Identität <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                  </ul>
+                </div>
+
+                <div class="services-nav-group">
+                  <div class="services-nav-group__header">
+                    <span class="services-nav-group__icon"><i class="fas fa-robot" aria-hidden="true"></i></span>
+                    <h3 class="services-nav-group__title">Geschäftsprozesse</h3>
+                  </div>
+                  <ul class="services-nav-group__links">
+                    <li><a href="./services/uipath-process-automation.html">UiPath-Automatisierung <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                  </ul>
+                </div>
+
+                <div class="services-mega-menu__footer">
+                  <span>Vollständige Übersicht aller TeamX Kernkompetenzen</span>
+                  <a href="./index.html#articles">Alle Leistungen im Überblick <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </li>
+            <li><a href="./gallery.html" class="active-link" aria-current="page">Galerie</a></li>
+            <li><a href="./index.html#features">Vorteile</a></li>
+            <li>
+              <button
+                class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-menu"
+                aria-haspopup="true"
+              >
+                Weitere Links <i class="fas fa-chevron-down" style="font-size: 12px; margin-left: 6px;" aria-hidden="true"></i>
+              </button>
+              <!-- start Megamenu -->
+              <div class="mega-menu" id="mega-menu" role="region" aria-label="Schnellübersicht">
+                <div class="image">
+                  <img src="../assets/Header/megamenu.webp" alt="TeamX Digitalbanner" />
+                </div>
+                <ul class="links">
+                  <li>
+                    <a href="./index.html#team">
+                      <i class="far fa-user fa-fw" aria-hidden="true"></i> Unser Team
+                    </a>
+                  </li>
+                  <li>
+                    <a href="./index.html#articles">
+                      <i class="far fa-building fa-fw" aria-hidden="true"></i> Dienstleistungen
+                    </a>
+                  </li>
+                  <li>
+                    <a href="./index.html#work-steps">
+                      <i class="far fa-clipboard fa-fw" aria-hidden="true"></i> Arbeitsablauf
+                    </a>
+                  </li>
+                </ul>
+                <ul class="links">
+                  <li>
+                    <a href="./index.html#videos">
+                      <i class="far fa-play-circle fa-fw" aria-hidden="true"></i> Top-Videos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="./index.html#stats">
+                      <i class="far fa-chart-bar fa-fw" aria-hidden="true"></i> Statistiken
+                    </a>
+                  </li>
+                  <li>
+                    <a href="./index.html#questions">
+                      <i class="far fa-paper-plane fa-fw" aria-hidden="true"></i> Rückruf anfordern
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <!-- End Megamenu -->
+            </li>
+          </ul>
+
+          <!-- Mobile Drawer Quick Info & CTA -->
+          <div class="mobile-drawer-footer">
+            <a href="./index.html#questions" class="mobile-drawer-cta">
+              <i class="far fa-paper-plane" aria-hidden="true"></i> Rückruf anfordern
+            </a>
+            <div class="mobile-drawer-lead">
+              <span>Halle (Saale), Deutschland • Mo–Fr 09:00–20:00 Uhr</span>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Header Controls: Always visible on both desktop & mobile -->
+        <div class="header-controls">
+          <!-- Language Selector -->
+          <div class="lang-switcher" id="langSwitcher" role="region" aria-label="Sprachauswahl">
+            <button
+              type="button"
+              class="lang-btn"
+              id="langBtn"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="langDropdown"
+              aria-label="Sprache ändern. Aktuelle Sprache: Deutsch"
+            >
+              <i class="fas fa-globe" aria-hidden="true"></i>
+              <span class="lang-current">Deutsch</span>
+              <span class="lang-current-code" aria-hidden="true">DE</span>
+              <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+            </button>
+            <ul class="lang-dropdown" id="langDropdown" role="menu" aria-labelledby="langBtn">
+              <li role="none">
+                <a href="../gallery.html" role="menuitem" class="lang-option" data-lang="en" lang="en" hreflang="en">
+                  <span class="lang-code">EN</span>
+                  <span class="lang-label">English</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="./gallery.html" role="menuitem" class="lang-option active" data-lang="de" lang="de" hreflang="de" aria-current="true">
+                  <span class="lang-code">DE</span>
+                  <span class="lang-label">Deutsch</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="../ar/gallery.html" role="menuitem" class="lang-option" data-lang="ar" lang="ar" hreflang="ar" dir="rtl">
+                  <span class="lang-code">AR</span>
+                  <span class="lang-label">العربية</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Light / Dark Mode Switcher -->
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-pressed="false"
+            aria-label="Zum dunklen Design wechseln"
+            title="Design wechseln (Hell / Dunkel)"
+          >
+            <span class="theme-toggle__track" aria-hidden="true">
+              <i class="fas fa-moon theme-icon-dark"></i>
+              <i class="fas fa-sun theme-icon-light"></i>
+            </span>
+            <span class="sr-only">Dunkles und helles Design umschalten</span>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button
+            class="mobile-nav-toggle"
+            id="mobileNavToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mainNavigation"
+            aria-label="Navigationsmenü öffnen"
+            title="Navigationsmenü öffnen"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- End Header -->
+
+    <main id="gallery-page">
+      <!-- Gallery Hero -->
+      <section class="gallery-hero" aria-label="Galerie-Einführung">
+        <div class="gallery-hero__overlay"></div>
+        <div class="gallery-hero__content">
+          <h1>Unsere Projektgalerie</h1>
+          <p>
+            Ein interaktives Portfolio mit fotorealistischen 3D-Blender-Welten,
+            modernen Webanwendungen, UI/UX-Systemen und markanten Corporate Identities.
+          </p>
+        </div>
+      </section>
+
+      <!-- Filter Bar -->
+      <section class="gallery-filters" role="toolbar" aria-label="Galerieprojekte filtern">
+        <div class="container">
+          <button class="filter-btn active" data-filter="all" id="filter-all" aria-pressed="true">
+            Alle Projekte
+          </button>
+          <button class="filter-btn" data-filter="3d" id="filter-3d" aria-pressed="false">
+            3D &amp; Visualisierung
+          </button>
+          <button class="filter-btn" data-filter="web" id="filter-web" aria-pressed="false">
+            Websites &amp; UI/UX
+          </button>
+          <button class="filter-btn" data-filter="graphic" id="filter-graphic" aria-pressed="false">
+            Grafikdesign &amp; Print
+          </button>
+          <button class="filter-btn" data-filter="branding" id="filter-branding" aria-pressed="false">
+            Branding &amp; Identität
+          </button>
+          <button class="filter-btn" data-filter="video" id="filter-video" aria-pressed="false">
+            Video &amp; Motion
+          </button>
+          <button class="filter-btn" data-filter="automation" id="filter-automation" aria-pressed="false">
+            Automatisierung &amp; RPA
+          </button>
+        </div>
+      </section>
+
+      <!-- Gallery Grid -->
+      <section class="gallery-page" aria-label="Portfolio-Raster">
+        <div class="container">
+          <!-- 3D / Blender -->
+          <article
+            class="gallery-item"
+            data-category="3d"
+            data-service-url="./services/3d-scene-creation.html"
+            data-status="Konzeptumgebung"
+            data-tools="Blender 4.0 / Cycles"
+            tabindex="0"
+            role="button"
+            aria-label="3D-Umgebungsszene Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/Blender scenes.webp" alt="3D Umgebungsszene – Blender 4.0" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>3D-Umgebungsszene</h3>
+                  <span>3D-Szenenerstellung</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="3D-Umgebungsszene in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/3d-scene-creation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="3d"
+            data-service-url="./services/product-animation.html"
+            data-status="Kommerzielles Reel"
+            data-tools="Blender / Cycles"
+            tabindex="0"
+            role="button"
+            aria-label="Produktanimation Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/Product animation.webp" alt="Kommerzielle 3D-Produktanimation" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Produktanimation</h3>
+                  <span>Produktanimation</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Produktanimation in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/product-animation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="3d"
+            data-service-url="./services/3d-scene-creation.html"
+            data-status="Lichtstudie"
+            data-tools="Blender 4.0 / Cycles"
+            tabindex="0"
+            role="button"
+            aria-label="Filmreifes Rendering Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/1.webp" alt="Fotorealistisches filmreifes 3D-Rendering" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Volumetrische Lichtstudie</h3>
+                  <span>3D-Szenenerstellung</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Lichtstudie in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/3d-scene-creation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Web Design -->
+          <article
+            class="gallery-item"
+            data-category="web"
+            data-service-url="./services/website-design-development.html"
+            data-status="Live-Website"
+            data-tools="HTML5 / CSS3 / Vanilla JS"
+            tabindex="0"
+            role="button"
+            aria-label="Unternehmenswebsite Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/website.webp" alt="Moderne Unternehmenswebsite" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Unternehmenswebsite</h3>
+                  <span>Webseitenentwicklung</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Unternehmenswebsite in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/website-design-development.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="web"
+            data-service-url="./services/ui-ux-design.html"
+            data-status="Design System"
+            data-tools="Figma / Auto Layout"
+            tabindex="0"
+            role="button"
+            aria-label="UI/UX-App-Design Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/figma.webp" alt="Mobile UI / UX Anwendungsoberfläche" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>UI/UX-App-Design</h3>
+                  <span>UI/UX-Design</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="UI/UX-App-Design in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/ui-ux-design.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="web"
+            data-service-url="./services/website-design-development.html"
+            data-status="Interaktive App"
+            data-tools="CSS Grid / Responsive Layout"
+            tabindex="0"
+            role="button"
+            aria-label="SaaS-Webplattform Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/31.webp" alt="SaaS Webanwendungs-Interface" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Web Application UI</h3>
+                  <span>Webseitenentwicklung</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Web Application UI in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/website-design-development.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Graphic Design -->
+          <article
+            class="gallery-item"
+            data-category="graphic"
+            data-service-url="./services/graphic-design-print.html"
+            data-status="Druckvorstufe CMYK"
+            data-tools="Photoshop / Illustrator"
+            tabindex="0"
+            role="button"
+            aria-label="Event-Flyer Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/flyer.webp" alt="Konzert- und Eventwerbung Flyer" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Event-Flyer &amp; Plakat</h3>
+                  <span>Grafikdesign &amp; Print</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Event-Flyer in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/graphic-design-print.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="graphic"
+            data-service-url="./services/graphic-design-print.html"
+            data-status="Werbekampagne"
+            data-tools="Illustrator / Print CMYK"
+            tabindex="0"
+            role="button"
+            aria-label="Gastronomie-Werbekampagne Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/Pizza AD.webp" alt="Gastronomie-Werbeflyer und Print" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Kulinarischer Werbeflyer</h3>
+                  <span>Grafikdesign &amp; Print</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Werbeflyer in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/graphic-design-print.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branding -->
+          <article
+            class="gallery-item"
+            data-category="branding"
+            data-service-url="./services/branding-identity.html"
+            data-status="Kundenprojekt"
+            data-tools="Vektor-Identität / Styleguide"
+            tabindex="0"
+            role="button"
+            aria-label="Corporate-Branding-Suite Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/branding.webp" alt="Umfassende Markenidentitätsrichtlinien" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Corporate-Branding-Suite</h3>
+                  <span>Branding &amp; Identität</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Corporate-Branding-Suite in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/branding-identity.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="branding"
+            data-service-url="./services/branding-identity.html"
+            data-status="Studio-Identität"
+            data-tools="Illustrator / Typografie"
+            tabindex="0"
+            role="button"
+            aria-label="Trio Studio Identität Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/Trio_Cover.webp" alt="Trio Studio Cover und Identität" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Trio Studio Identität</h3>
+                  <span>Branding &amp; Identität</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Trio Studio Identität in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/branding-identity.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Video & Motion -->
+          <article
+            class="gallery-item"
+            data-category="video"
+            data-service-url="./services/video-editing-content-creation.html"
+            data-status="Kommerzielles Reel"
+            data-tools="Premiere Pro / After Effects"
+            tabindex="0"
+            role="button"
+            aria-label="Kommerzielles Video-Reel Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/F2.webp" alt="Dynamisches Video-Reel und Motion Graphics" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Kommerzielles Video-Reel</h3>
+                  <span>Videoschnitt &amp; Content</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Video-Reel in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/video-editing-content-creation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="gallery-item"
+            data-category="video"
+            data-service-url="./services/video-editing-content-creation.html"
+            data-status="Atmosphärische Sequenz"
+            data-tools="After Effects / Audition"
+            tabindex="0"
+            role="button"
+            aria-label="Lichtstudie Video Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Gallery/light-preview.webp" alt="Atmosphärische Beleuchtungsstudie" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>Atmosphärische Videostudie</h3>
+                  <span>Videoschnitt &amp; Content</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="Lichtstudie Video in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/video-editing-content-creation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Automation & RPA -->
+          <article
+            class="gallery-item"
+            data-category="automation"
+            data-service-url="./services/uipath-process-automation.html"
+            data-status="Demonstration Workflow"
+            data-tools="UiPath Studio / VB.NET"
+            tabindex="0"
+            role="button"
+            aria-label="UiPath-Automatisierungs-Workflow Details ansehen"
+          >
+            <div class="gallery-item__image">
+              <img src="../assets/Articles/uipath.webp" alt="UiPath Robotergestützter Prozessablauf" loading="lazy" />
+              <div class="gallery-item__overlay">
+                <div class="gallery-item__info">
+                  <h3>UiPath-Bot-Workflow</h3>
+                  <span>Geschäftsprozesse</span>
+                </div>
+                <button class="gallery-item__zoom" type="button" aria-label="UiPath-Bot-Workflow in der Lightbox vergrößern">
+                  <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-item__card-footer">
+              <a href="./services/uipath-process-automation.html" class="gallery-item__service-link">
+                <span>Leistung ansehen</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-view-all">
+          <a href="./index.html#questions">Benötigen Sie ein ähnliches Projekt? <i class="fas fa-paper-plane" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Bildvorschau-Betrachter"
+      aria-hidden="true"
+    >
+      <button class="lightbox__close" id="lightboxClose" aria-label="Vorschau schließen">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="Vorheriges Projektbild">
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <button class="lightbox__next" id="lightboxNext" aria-label="Nächstes Projektbild">
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </button>
+      <div class="lightbox__content">
+        <img src="" alt="" id="lightboxImg" />
+        <div class="lightbox__caption" id="lightboxCaption" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- start footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="box">
+          <h3>TeamX</h3>
+          <p class="text">
+            Von modernen Webanwendungen bis zu virtuellen 3D-Welten, Motion Graphics bis zu RPA-Bots –
+            wir entwickeln digitale Meisterwerke, die Ihr Unternehmen voranbringen.
+          </p>
+        </div>
+
+        <div class="box">
+          <div class="line">
+            <i class="fas fa-map-marker-alt fa-fw" aria-hidden="true"></i>
+            <div class="info">Halle (Saale), Deutschland</div>
+          </div>
+          <div class="line">
+            <i class="fas fa-clock fa-fw" aria-hidden="true"></i>
+            <div class="info">Öffnungszeiten: Montag – Freitag, 09:00 bis 20:00 Uhr MEZ</div>
+          </div>
+          <div class="line">
+            <i class="fas fa-phone-volume fa-fw" aria-hidden="true"></i>
+            <div class="info">Entwicklungsleitung: Eragon-816</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <h4 style="color: white; font-size: 18px; margin: 0 0 16px; font-weight: 700;">Portfolio-Highlights</h4>
+          <div class="footer-gallary">
+            <img src="../assets/Footer/gallery-01.webp" alt="3D Umgebungsszene Miniaturansicht" loading="lazy" />
+            <img src="../assets/Footer/gallery-02.webp" alt="Produktanimation Miniaturansicht" loading="lazy" />
+            <img src="../assets/Footer/gallery-03.webp" alt="Filmische Beleuchtung Miniaturansicht" loading="lazy" />
+            <img src="../assets/Footer/gallery-04.webp" alt="Webentwicklung Miniaturansicht" loading="lazy" />
+            <img src="../assets/Footer/gallery-05.webp" alt="UI UX Design Miniaturansicht" loading="lazy" />
+            <img src="../assets/Footer/gallery-06.webp" alt="Print Flyer Miniaturansicht" loading="lazy" />
+          </div>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 TeamX. Konzipiert und entwickelt von Eragon816.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="../js/gallery/gallery.js"></script>
+  </body>
+</html>
