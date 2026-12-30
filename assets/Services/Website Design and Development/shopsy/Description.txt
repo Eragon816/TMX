@@ -1,0 +1,6 @@
+TITLE : 🛍️ Shopsy — E-Commerce Website
+
+Tools :   HTML5, Tailwind CSS, JavaScript, Scroll Animations, Interactive Sliders, Responsive Layouts
+
+Description : A modern, fully responsive fashion e-commerce storefront featuring smooth scroll animations, an interactive hero slider, product category grids, an instant order popup modal, and a full dark/light theme switch.
+

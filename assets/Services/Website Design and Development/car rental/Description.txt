@@ -1,0 +1,6 @@
+TITLE : 🏎️ Car Rental Website
+
+Tools :   HTML5, CSS3, JavaScript, Scroll Animations, Interactive Sliders, Responsive Layouts
+
+Description : A modern, fully responsive car rental platform featuring a smooth rental booking flow, featured vehicle showcases, interactive customer reviews, and dynamic scroll animations.e hero slider, product category grids, an instant order popup modal, and a full dark/light theme switch.
+

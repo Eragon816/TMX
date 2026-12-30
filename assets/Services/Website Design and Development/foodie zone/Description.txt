@@ -1,0 +1,5 @@
+TITLE : 🍛 Foodie — Restaurant Website
+
+Tools :   HTML 5 , Tailwind CSS,  JavaScript, Scroll Animations, Interactive Sliders, Responsive Layouts
+
+Description : A modern, fully responsive restaurant platform featuring an animated hero showcase, interactive service cards, dark/light mode, and a customer testimonials slider.

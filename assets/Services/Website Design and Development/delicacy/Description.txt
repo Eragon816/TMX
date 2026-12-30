@@ -1,0 +1,5 @@
+TITLE : 🛒 Delicacy — Fresh Produce & Grocery Store
+
+Tools :   HTML5, CSS3 , JavaScript, Bootstrap 5, Responsive Layouts, Interactive Sliders
+
+Description : A vibrant, fully responsive food market website featuring a featured hero carousel, categorized product cards, client reviews showcase, and a subscriber email signup section.

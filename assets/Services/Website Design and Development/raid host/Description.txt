@@ -1,0 +1,5 @@
+TITLE : 🎮 Games Servers Website
+
+Tools :   HTML 5 , Bootstrap 5,  JavaScript, Interactive Sliders, Responsive Layouts
+
+Description : A modern, fully responsive platform for game server providers featuring an interactive game slider, flexible subscription pricing plans, an FAQ accordion, and a server management control panel UI.

@@ -1,0 +1,5 @@
+TITLE : 📊 Admin Dashboard & Management Portal
+
+Tools :   HTML5, CSS3 , JavaScript, Responsive Layouts
+
+Description : A modern, feature-rich admin web application featuring multi-page views including user profiles, project tracking, course listings, files management, and subscription plans.
